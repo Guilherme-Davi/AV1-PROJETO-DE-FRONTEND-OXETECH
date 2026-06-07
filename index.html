@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diario de Treinos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="topo">
+        <h1>Diário de Treinos</h1>
+        <p>Organize seus exercicios da semana</p>
+    </header>
+
+    <main class="container my-4">
+        <section class="row">
+            <article class="col-md-5 mb-3">
+                <h2>Novo exercicio</h2>
+
+                <form id="formTreino" class="card p-3">
+                    <label for="nomeExercicio">Exercicio</label>
+                    <input type="text" id="nomeExercicio" class="form-control mb-3" placeholder="ex: Supino reto">
+
+                    <label for="categoria">Categoria</label>
+                    <select id="categoria" class="form-select mb-3">
+                        <option value="Peito">Peito</option>
+                        <option value="Costas">Costas</option>
+                        <option value="Perna">Perna</option>
+                        <option value="Ombro">Ombro</option>
+                        <option value="Bíceps">Bíceps</option>
+                        <option value="Tríceps">Tríceps</option>
+                    </select>
+
+                    <button class="btn btn-primary" type="submit">Adicionar</button>
+                </form>
+            </article>
+
+            <section class="col-md-7">
+                <h2>Lista de treinos</h2>
+                <section id="listaTreinos" class="lista">
+                    <article class="card treino-card">
+                        <h3>Agachamento</h3>
+                        <p>Categoria: Perna</p>
+                        <button class="btn btn-danger btn-sm remover">Remover</button>
+                    </article>
+                </section>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projeto de Frontend - AV1</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
